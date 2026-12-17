@@ -1,0 +1,6 @@
+{
+  "name": "SentinelScan",
+  "description": "Modular web application security assessment tool for scope-validated HTTP, TLS, header, cookie, CORS, exposure, and OpenAPI configuration reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
